@@ -2,6 +2,13 @@
 
 All notable changes to the Image Map module will be documented in this file.
 
+## 1.3.3 - 2026-12-18
+
+Resubmission to the Moodle Marketplace review. The review ticket (CONTRIB-10391) was closed when plugin reviews moved to the Marketplace, and a new version starts a new review.
+
+### Changed
+- Version bump only; the code is the same as 1.3.2, which fixed every finding of the last review (#36, #37, #38, #39, #40).
+
 ## 1.3.2 - 2026-11-27
 
 Changes requested by the Moodle Marketplace review (CONTRIB-10391).
